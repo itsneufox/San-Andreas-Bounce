@@ -143,9 +143,9 @@ void LoadConfig() {
 float Ease(float x, int type) {
     switch (type) {
     case 0: return x;
-    case 1: return -(std::cosf(3.14159265f * x) - 1.0f) * 0.5f;
-    case 2: return x < 0.5f ? 2.0f * x * x : 1.0f - std::powf(-2.0f * x + 2.0f, 2.0f) * 0.5f;
-    case 3: return x < 0.5f ? 4.0f * x * x * x : 1.0f - std::powf(-2.0f * x + 2.0f, 3.0f) * 0.5f;
+    case 1: return -(std::cos(3.14159265f * x) - 1.0f) * 0.5f;
+    case 2: return x < 0.5f ? 2.0f * x * x : 1.0f - std::pow(-2.0f * x + 2.0f, 2.0f) * 0.5f;
+    case 3: return x < 0.5f ? 4.0f * x * x * x : 1.0f - std::pow(-2.0f * x + 2.0f, 3.0f) * 0.5f;
     case 10: {
         const auto easeOutBounce = [](float t) {
             constexpr float n1 = 7.5625f;
